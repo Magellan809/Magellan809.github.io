@@ -22,6 +22,22 @@
     }
    img[src="me.jpg"] { display: block; margin: auto; }
 h1, h1 + p { text-align: center; }
+body {
+  background: #0d0d0d radial-gradient(circle at top, #332b00, transparent 500px) no-repeat;
+}
+img { box-shadow: 0 8px 25px rgba(255,215,0,0.25); }
+h3 { border-left: 4px solid gold; padding-left: 12px; }
+a {
+  display: inline-block;
+  padding: 10px 22px;
+  border: 2px solid gold;
+  border-radius: 25px;
+  text-decoration: none;
+}
+h1 { animation: rise 1s ease; }
+@keyframes rise {
+  from { opacity: 0; transform: translateY(20px); }
+}
   </style>
 </head>
 <body>
